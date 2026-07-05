@@ -37,9 +37,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0465_000.yaml, hash: 'sha256:3c57f967900235545adab5ab7f1f6275c93309a66ee50641a59655ffcf50512d'}
-  - {seq: 1, filename: KR6i0465_001.yaml, hash: 'sha256:574cb724339a8e7f985206daf63b377b6b244cac788459fe4476b284df667864'}
+  - {seq: 1, filename: KR6i0465_001.yaml, hash: 'sha256:647458fa75db192c0c53415612c4fa51d45a7e79b7052fa5616dece4e5f91230'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0465_001.markers.yaml, hash: 'sha256:555c8dd4739a0baeb62936df7878d45743e7784a3a662bc891cb4446562508f4'}
+  - {seq: 0, role: markers, filename: assets/KR6i0465_000.markers.yaml, hash: 'sha256:2ba27a37e8e3fb0bfd524958db244b30a5b625e3f312c3f02bef9aa37e383f14'}
+  - {seq: 1, role: markers, filename: assets/KR6i0465_001.markers.yaml, hash: 'sha256:50cd86eef940d08147a4d45a9094a09b5e1fa75466ec40023d85acb0db80489e'}
 table_of_contents:
 - ref:
     seq: 1
@@ -51,7 +52,4 @@ table_of_contents:
   label: 三慧經
   type: juan
   level: 1
-hash: sha256:7d4c7b7a4d6e4acd92309aca704cbb87b66499af360ead52cc9d282b98e7a7c4
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:6a911ecffb3e7b5a7d213a9176125a56136778a6977acd120a1fc79c4036d8bf
