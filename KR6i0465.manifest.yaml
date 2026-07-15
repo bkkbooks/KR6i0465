@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0465/v1
 canonical_location: https://kanripo.org/bkk/KR6i0465/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 三慧經
   identifiers:
@@ -37,10 +37,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0465_000.yaml, hash: 'sha256:3c57f967900235545adab5ab7f1f6275c93309a66ee50641a59655ffcf50512d'}
-  - {seq: 1, filename: KR6i0465_001.yaml, hash: 'sha256:647458fa75db192c0c53415612c4fa51d45a7e79b7052fa5616dece4e5f91230'}
+  - {seq: 1, filename: KR6i0465_001.yaml, hash: 'sha256:c20f4f4d0b5b1074f9a9d4c879b8114873938aeb8f9cb01aa0e7a91f556ac431'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0465_000.markers.yaml, hash: 'sha256:2ba27a37e8e3fb0bfd524958db244b30a5b625e3f312c3f02bef9aa37e383f14'}
-  - {seq: 1, role: markers, filename: assets/KR6i0465_001.markers.yaml, hash: 'sha256:50cd86eef940d08147a4d45a9094a09b5e1fa75466ec40023d85acb0db80489e'}
+  - {seq: 1, role: markers, filename: assets/KR6i0465_001.markers.yaml, hash: 'sha256:7b43ab218471be170bc72e1fca3a4dcd9d5f7ac55862bb035fc8298ff23d1e49'}
 table_of_contents:
 - ref:
     seq: 1
@@ -52,4 +52,7 @@ table_of_contents:
   label: 三慧經
   type: juan
   level: 1
-hash: sha256:6a911ecffb3e7b5a7d213a9176125a56136778a6977acd120a1fc79c4036d8bf
+hash: sha256:3bff127da03899c2dbb4e2a891d5b1c78906efc28656b6984078c1d8ba977b56
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
